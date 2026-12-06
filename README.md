@@ -1,6 +1,18 @@
 # anvilstead ClipFlow
 
-网页工作台。产品在 [https://anvilstead.com](https://anvilstead.com)。[https://studio.anvilstead.com](https://studio.anvilstead.com) 打开的是同一套工作台。
+anvilstead ClipFlow 是短视频生成与剪辑技术的网页工作台。它把文案、图片和已有片子收成一条能剪的成片：文生视频、图生视频、视频生视频，再加上时间轴剪辑、字幕、配音、配乐和音效。面向抖音、小红书、TikTok、Instagram Reels 和 Facebook Reels。
+
+产品在 [https://anvilstead.com](https://anvilstead.com)。[https://studio.anvilstead.com](https://studio.anvilstead.com) 打开的是同一套工作台。
+
+## 视频生成与剪辑
+
+- 文生视频：从口播文字生成一条带镜头和字幕的成片。
+- 图生视频：用素材库里的图片做画面。
+- 视频生视频：在上传的片子上重剪。
+- 剪辑台：时间轴、预览、分割、转场、调色、运镜、封面。
+- 声音：配音、配乐、音效和声音克隆的录音入口。合成在服务器上完成。
+
+这个仓库是上述工作台的网页源代码。生成、配音和配图的服务器程序不在这里。
 
 这个仓库只有浏览器里的剪辑界面：时间轴、预览、字幕、素材库、模型设置。生成、配音、声音克隆和配图在 anvilstead.com 的服务器上完成，那些代码不在这里。
 
