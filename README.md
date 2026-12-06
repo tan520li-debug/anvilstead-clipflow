@@ -15,7 +15,11 @@ npm run dev
 
 浏览器打开 `http://127.0.0.1:5173`。页面上的生成请求会转到 `https://anvilstead.com`。模型名称和 API Key 由使用者自己填写，保存在这台浏览器里。
 
-出品人：合肥拓路人信息科技有限公司  
-联系邮箱：tan520li@gmail.com  
+出品人：合肥拓路人信息科技有限公司
+
+- QQ 群：1139276565
+- Gmail：tan520li@gmail.com
+- WhatsApp：15856918353
+
 协议：[anvilstead ClipFlow 开源协议](协议.md)  
 源代码许可：[MIT](LICENSE)
