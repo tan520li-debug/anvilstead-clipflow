@@ -17,4 +17,5 @@ npm run dev
 
 出品人：合肥拓路人信息科技有限公司  
 联系邮箱：tan520li@gmail.com  
-开源协议：[MIT](LICENSE)
+协议：[anvilstead ClipFlow 开源协议](协议.md)  
+源代码许可：[MIT](LICENSE)
